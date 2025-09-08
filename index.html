@@ -6,6 +6,27 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <header>
+        <h1>This is My header</h1>
+    </header>
+    <main>
+        <h2>Welcome to my Dom</h2>
+        <ul>
+            <li>Shafayet</li>
+            <li>Bonobash</li>
+            <li>Jalali set</li>
+        </ul>
+    </main>
+    <script>
+        // console.log('Hello from Javascript')
+        // console.log('Hello bole chole gelo')
+        const liCollection =document.getElementsByTagName('li');
+        console.log(liCollection);
+        for(const li of liCollection){
+            console.log(li.innerText);
+        }
+
+    </script>
+    <script src="js/hello.js"></script>
 </body>
 </html>
